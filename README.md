@@ -17,3 +17,9 @@ I also make the [gamepad mod](https://github.com/petergeneric/thief-dark-project
 - Manage multiple Thief installs (Thief 1, Thief 2, different NewDark versions, etc.)
 - Rich discord activity
 - (future) import your existing gameplay statistics and ratings from FMSel/AngelLoader
+
+
+
+
+## Credits
+Logo is <em>Thief</em> by Hamstring from <a href="https://thenounproject.com/browse/icons/term/thief/" target="_blank" title="thief Icons">Noun Project</a> (CC BY 3.0)
