@@ -22,4 +22,4 @@ I also make the [gamepad mod](https://github.com/petergeneric/thief-dark-project
 
 
 ## Credits
-Logo is <em>Thief</em> by Hamstring from <a href="https://thenounproject.com/browse/icons/term/thief/" target="_blank" title="thief Icons">Noun Project</a> (CC BY 3.0)
+Logo is <em>Thief</em> by Hamstring from the <a href="https://thenounproject.com/icon/thief-8277038/" target="_blank">Noun Project</a> (CC BY 3.0)
