@@ -2,9 +2,11 @@
 
 Dark Manager: A Thief FM downloader and manager
 
+![](screenshot.webp)
+
 # Goal
 
-Dark Manager aims to simplify FM and Mod installation and management, continuing on from amazing tools like [AngelLoader](https://github.com/FenPhoenix/AngelLoader), which ceased development in December 2025, and the venerable FMSel.
+Dark Manager aims to simplify FM and Mod installation and management.
 
 One of my major goals is to let new players easily get started with FMs in Thief: to get mods and missions, and not to worry about tooling setup or NewDark versions. I want them to be able to experience and get involved in the amazing community that exists around this game without having to understand what they need to click in DMM2, why they don't unpack the FM zip file they just downloaded, and to not have to remember that they've just grabbed a Thief 2 FM, not a Thief 1 FM (or that this mission requires 1.28, not 1.27).
 
@@ -12,14 +14,15 @@ I also make the [gamepad mod](https://github.com/petergeneric/thief-dark-project
 
 # Features
 
-- Directly download and play missions from Thief Guild and Thievery Customs
+- Discover, download, and play missions from one app
 - Operate with a controller, or with keyboard & mouse
 - Manage multiple Thief installs (Thief 1, Thief 2, different NewDark versions, etc.)
 - Rich discord activity
 - (future) import your existing gameplay statistics and ratings from FMSel/AngelLoader
 
 
-
+![](mission-pane.webp)
 
 ## Credits
-Logo is <em>Thief</em> by Hamstring from the <a href="https://thenounproject.com/icon/thief-8277038/" target="_blank">Noun Project</a> (CC BY 3.0)
+ - Logo is <em>Thief</em> by Hamstring from the <a href="https://thenounproject.com/icon/thief-8277038/" target="_blank">Noun Project</a> (CC BY 3.0)
+ - Fan Missions catalogued and hosted by [Thief Guild](https://www.thiefguild.com/)
