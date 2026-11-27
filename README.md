@@ -2,7 +2,7 @@
 
 Dark Manager: A Thief FM downloader and manager
 
-![](screenshot.webp)
+![](screenshots/missions.webp)
 
 # Goal
 
@@ -22,7 +22,18 @@ I also make the [gamepad mod](https://github.com/petergeneric/thief-dark-project
 - Import your existing gameplay statistics and ratings from FMSel/AngelLoader
 
 
-![](mission-pane.webp)
+![](screenshots/tools.webp)
+*Run patchers*
+
+![](screenshots/games.webp)
+*Manage games*
+
+![](screenshots/mission-pane.webp)
+*Manage missions*
+
+![](screenshots/mods.webp)
+*Manage mods*
+
 
 ## Credits
  - Logo is <em>Thief</em> by Hamstring from the <a href="https://thenounproject.com/icon/thief-8277038/" target="_blank">Noun Project</a> (CC BY 3.0)
