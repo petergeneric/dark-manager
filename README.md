@@ -1,6 +1,6 @@
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-brightgreen?style=for-the-badge&logo=github)](https://github.com/petergeneric/dark-manager/releases/latest/download/dark-manager-0.7.0-windows-x86_64-setup.exe)
-[![Download for Steam Deck](https://img.shields.io/badge/Download-Steam%20Deck-brightgreen?style=for-the-badge&logo=github)](https://github.com/petergeneric/dark-manager/releases/latest/download/dark-manager-0.7.0-linux-x86_64.AppImage)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-brightgreen?style=for-the-badge&logo=github)](https://github.com/petergeneric/dark-manager/releases/latest/download/dark-manager_Windows.exe)
+[![Download for Steam Deck](https://img.shields.io/badge/Download-Steam%20Deck-brightgreen?style=for-the-badge&logo=github)](https://github.com/petergeneric/dark-manager/releases/latest/download/dark-manager_Steam-Deck.AppImage)
 
 ![](logo.png)
 
